@@ -161,9 +161,11 @@ For the deployment workflow to function, the following secrets must be configure
 
 ## License
 
-Copyright © 2025 AutoGence L.L.C. All rights reserved.
+Copyright © 2025 AutoGence L.L.C.
 
-This documentation is open-source and available for community contributions, but the AutoGence brand, logos, and product names are trademarks of AutoGence L.L.C.
+AutoGence makes this documentation and code available under the [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE). Section 2 excludes Anthropic, PBC and the other parties defined there. Third-party materials retain their respective licenses.
+
+The license does not grant rights to AutoGence’s name, logos, or product names, including Harfy.
 
 ## Community & Support
 

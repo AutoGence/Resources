@@ -237,10 +237,10 @@ Update any references to the old repository location:
 
 ## Step 11: Announce the Move
 
-1. Create a GitHub Discussion or Issue announcing the open-source release
+1. Create a GitHub Discussion or Issue announcing the public repository and its [MITNC-1.0 license](./LICENSE)
 2. Share on AutoGence Discord
 3. Update main website (autogence.ai) to link to GitHub repo
-4. Consider a blog post about open-sourcing the documentation
+4. Consider a blog post about publishing the documentation on GitHub
 
 ## Post-Setup Verification
 
